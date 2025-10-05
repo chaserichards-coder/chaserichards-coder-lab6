@@ -1,0 +1,17 @@
+commit 2e6583430d2be9c81a625ba875aa157cff94d63f
+Author: Maxwell Chase Richards <mrichards28@Maxwells-MacBook-Pro.local>
+Date:   Sun Oct 5 13:42:05 2025 -0400
+
+    test cases pass, visual inspection doesnt seem to work well
+
+commit 70236bcfbaeb17ab7c1ee13bfd1898a7cc1e7843
+Author: Maxwell Chase Richards <mrichards28@Maxwells-MacBook-Pro.local>
+Date:   Wed Oct 1 16:28:35 2025 -0400
+
+    adding some more files to the repo
+
+commit f420ee297cf808ded1246eb3610c89417f16042e
+Author: Maxwell Chase Richards <mrichards28@Maxwells-MacBook-Pro.local>
+Date:   Wed Oct 1 16:26:07 2025 -0400
+
+    pushing new files to git
